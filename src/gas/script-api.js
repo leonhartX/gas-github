@@ -73,8 +73,8 @@ class ScriptApi {
         showLog('Successfully pulled from scm');
         location.reload();
       })
-      .catch((err) => {
-        showLog(err.responseJSON.error.message, LEVEL_ERROR);
+      .catch((jqXHR) => {
+        showLog(jqXHR.responseJSON.error.message, LEVEL_ERROR);
       });
   }
 
@@ -131,8 +131,8 @@ class ScriptApi {
         showLog('Successfully pulled from scm');
         location.reload();
       })
-      .catch((err) => {
-        showLog(err.responseJSON.error.message, LEVEL_ERROR);
+      .catch((jqXHR) => {
+        showLog(jqXHR.responseJSON.error.message, LEVEL_ERROR);
       });
   }
 
