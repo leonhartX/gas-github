@@ -74,7 +74,7 @@ class ScriptApi {
         location.reload();
       })
       .catch((err) => {
-        showLog(err.message, LEVEL_ERROR);
+        showLog(err.responseJSON.error.message, LEVEL_ERROR);
       });
   }
 
@@ -132,7 +132,7 @@ class ScriptApi {
         location.reload();
       })
       .catch((err) => {
-        showLog(err.message, LEVEL_ERROR);
+        showLog(err.responseJSON.error.message, LEVEL_ERROR);
       });
   }
 
