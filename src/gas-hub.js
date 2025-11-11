@@ -136,8 +136,12 @@ function initPageContent() {
       $.get(chrome.runtime.getURL('content/modal.html'))
     ])
     .then((content) => {
-      $('.INSTk').last().before(content[0]);
-      $('body').children().last().after(content[1]);
+      if ($('div#config-button').length == 0) {
+        $('.INSTk').last().before(content[0]);
+      }
+      if ($('div#diff-modal').length == 0) {
+        $('body').children().last().after(content[1]);
+      }
     })
     .then(() => {
       $(document).on('click', '.scm-alert-dismiss', () => {
