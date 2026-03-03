@@ -1,5 +1,6 @@
 defaults: &defaults
-  machine: true
+  machine:
+    image: ubuntu-2204:current
   working_directory: ~/gas-github
 
 version: 2
