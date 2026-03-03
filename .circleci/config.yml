@@ -8,8 +8,8 @@ jobs:
     <<: *defaults
     steps:
       - checkout
-      - run: source $NVM_DIR/nvm.sh && nvm install 6.1.0
-      - run: source $NVM_DIR/nvm.sh && nvm use 6.1.0
+      - run: source $NVM_DIR/nvm.sh && nvm install 18
+      - run: source $NVM_DIR/nvm.sh && nvm use 18
       - run: npm install --dev
       - run: bundle install
       - run: danger
