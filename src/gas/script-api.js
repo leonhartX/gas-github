@@ -52,6 +52,11 @@ class ScriptApi {
         }
       });
     const files = updatedFiles.concat(remainedFiles);
+    files.sort((a, b) => {
+      if (a.name === 'appsscript') return -1;
+      if (b.name === 'appsscript') return 1;
+      return a.name.localeCompare(b.name);
+    });
     console.log(files)
 
     this.updateToken()
